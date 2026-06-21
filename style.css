@@ -1,0 +1,51 @@
+body {
+    text-align: center;
+    font-family: Consolas, Courier New, monospace;
+    padding: 20px;
+    background-color: black;
+    color: #00ff00;
+}
+
+h1 {
+    color: #00ff00;
+    text-shadow: 0 0 20px #00ff00;
+}
+
+button {
+    background-color: black;
+    color: #00ff00;
+    border: 1px solid #00ff00;
+    padding: 12px 20px;
+    font-size: 16px;
+    margin: 5px;
+}
+
+button:hover {
+    box-shadow: 0 0 10px #00ff00;
+}
+
+textarea {
+    width: 80%;
+    height: 300px;
+    line-height: 30px;
+    background-image: linear-gradient(
+        transparent 29px,
+        #cccccc 30px
+   background-color: black;
+   color: #00ff00;
+   border: 2px solid #00ff00;
+    );
+    background-size: 100% 30px;
+}
+#pageNumber {
+    font-size: 20px;
+    font-weight: bold;
+}
+#matrix{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    z-index:-1;
+}

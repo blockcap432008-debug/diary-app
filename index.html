@@ -1,0 +1,44 @@
+﻿
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Diary</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <canvas id="matric"></canvas>
+   <div id="loginBox">
+    <h2>🔒 Login</h2>
+
+    <input type="password" id="password" placeholder="Enter Password">
+
+    <br><br>
+
+    <button onclick="login()">Login</button>
+    </div>
+
+    <div id="diaryApp" style="display:none;">
+
+    
+
+    <h1>💻 JEEVITHA'S SECRET HACKER DIARY 🔒</h1>
+    <p id="datetime"></p>
+    <p id="pageNumber">Page 1</p>
+
+    <textarea id="diary" placeholder="Write here..."></textarea>
+
+    <br><br>
+    <button onclick="saveDiary()">💾 Save</button>
+
+    <button onclick="prevPage()">⬅️ Prev</button>
+    <button onclick="nextPage()">Next ➡️</button>
+    <button onclick="newPage()">📄 New Page</button>
+    <button onclick="deletePage()">🗑️ Delete</button>
+    <button onlinck="downloadDiary()">Download</button>
+    
+    <script src="script.js"></script>
+
+</body>
+</div>
+</html>
